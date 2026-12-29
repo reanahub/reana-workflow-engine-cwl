@@ -67,7 +67,7 @@ setup(
             "run-cwl-workflow=" "reana_workflow_engine_cwl.tasks:run_cwl_workflow",
         ]
     },
-    python_requires=">=3.8",
+    python_requires=">=3.12",
     extras_require=extras_require,
     install_requires=install_requires,
     classifiers=[
